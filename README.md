@@ -41,6 +41,15 @@ The older SDL version 1.2 is still supported, but deprecated.
 Please do not add new platform code for this library.
 
 
+## How To Use
+
+1. Download the release build (player.exe).
+2. Now place the player.exe in the folder where your games .exe is stored.
+3. Run player.exe
+4. It will automatically find your games .exe and data.
+5. Navigate through the player using the arrow keys and press "Enter" to run the game.
+
+    
 ## Daily builds
 
 Up to date binaries for assorted platforms are available at our continuous
